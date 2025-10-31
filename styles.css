@@ -1,0 +1,14 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; background:#f5f7fb; }
+.app header { display:flex; align-items:center; justify-content:space-between; padding:12px 20px; background:#222; color:#fff; }
+.app header h1 { margin:0; font-size:20px; }
+.app header nav a, .app header nav button { color:#fff; margin-left:12px; text-decoration:none; }
+.app main { padding:20px; }
+.card{ background:#fff; padding:16px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.08); max-width:900px; margin:20px auto; }
+input, textarea { display:block; width:100%; padding:8px; margin-top:6px; margin-bottom:12px; }
+button{ padding:8px 12px; cursor:pointer; }
+.mood-tile { padding:12px; border-radius:8px; }
+.mood-tile img{ max-width:100%; margin-top:8px; display:block; }
+.timeline-item{ padding:12px; margin:12px 0; background:#fff; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,0.05); }
+.emoji{ font-size:24px; margin-right:6px; }
+.error{ color:crimson; }
+.info{ color:green; }
